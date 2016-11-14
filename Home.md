@@ -1,0 +1,22 @@
+Welcome to the ecs-alfresco-content-store wiki!
+
+## You configure the alfresco content store plugin by adding lines to alfresco-global.properties in your alfresco installation. Here are the lines for the plugin.
+
+    #where to store the data
+    ecss3.bucketName=
+    #threshold for multipart file upload (bytes).
+    ecss3.large_file_upload_threshold=10485760
+    #part size when using multipart file upload (bytes).
+    ecss3.large_file_part_size=3145728
+    #configuration parameters for the ecs client
+    ecss3.config_uri=
+    #configuration parameters for the ecs client - legacy version
+    ecss3.endpoint=
+    ecss3.access_key=
+    ecss3.secret_key=
+    ecss3.enable_vhost=
+    ecss3.smart_client=
+
+You always need to specify a unique bucketName for storing your alfresco data. Most instances should use the default values for the large file upload threshold and part size, although you may modify those to fine-tune your performance. You specify most of the remaining client configuration parameters by setting either the config uri property, or the remaining 5 properties. Information on these parameters may be found at the URL below, except for endpoint, which is the base S3 URL, e.g., `https://my-s3-server.my_company.com:1066/root_context/`.
+
+https://github.com/EMCECS/ecs-object-client-java/wiki/Config-URI-format
