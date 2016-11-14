@@ -1,6 +1,8 @@
 Welcome to the ecs-alfresco-content-store wiki!
 
-## You configure the alfresco content store plugin by adding lines to alfresco-global.properties in your alfresco installation. Here are the lines for the plugin.
+## Configuring the plugin
+
+You configure the alfresco content store plugin by adding lines to alfresco-global.properties in your alfresco installation. Here are the lines for the plugin.
 
     #where to store the data
     ecss3.bucketName=
