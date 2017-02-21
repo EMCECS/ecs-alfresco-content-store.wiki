@@ -1,5 +1,9 @@
 Welcome to the ecs-alfresco-content-store wiki!
 
+## Debugging plugin failures
+
+If the plugin fails, it's usually because of a problem with the ECS connection. To find the root cause, search for the first FATAL error in the log. That will usually tell you what the problem was.
+
 ## Configuring the plugin
 
 You configure the alfresco content store plugin by adding lines to `alfresco-global.properties` in your alfresco installation. Here are the configuration lines for the plugin.
