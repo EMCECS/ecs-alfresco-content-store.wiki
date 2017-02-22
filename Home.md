@@ -1,8 +1,11 @@
 Welcome to the ecs-alfresco-content-store wiki!
 
-## Debugging plugin failures
+## Debugging plugin and Alfresco failures
 
-If the plugin fails, it's usually because of a problem with the ECS connection. To find the root cause, search for the first FATAL error in the log. That will usually tell you what the problem was.
+If the plugin fails, it is usually because of a problem with the ECS connection. To find the root cause, search for the first FATAL error in the log. That will usually tell you what the problem was.
+
+If Alfresco fails because it cannot find content, it is most likely that the plugin was not installed before you first ran Alfresco. Changing the primary content storage mechanism once any data has been stored will always break your Alfresco deployment, and there is no workaround for this. The only fix is to reinstall Alfresco and then reinstall the plugin BEFORE you start Alfresco.
+
 
 ## Configuring the plugin
 
